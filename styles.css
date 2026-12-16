@@ -124,10 +124,12 @@ a { color: inherit; text-underline-offset: .2em; }
   color: var(--blanco);
 }
 .hero__entrada { max-width: 44ch; margin: 1.6rem 0 2.2rem; font-size: 1.18rem; color: var(--texto-2); }
-.hero__franja { background: var(--amarillo); color: var(--tinta); position: relative; }
+.hero__busco { text-transform: none; letter-spacing: 0; font-size: 1.08rem; text-align: center; padding-inline: 1.4rem; }
+.hero__franja { background: var(--grafito); color: var(--blanco); position: relative; }
 .hero__franja-fila { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding-block: 1rem; font-weight: 700; font-variation-settings: "wdth" 108; }
 .hero__franja-fila > * { display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; }
 .hero__franja-fila > :last-child { margin-left: auto; font-weight: 600; }
+.hero__franja .icono { color: var(--amarillo); }
 .hero__franja a:hover { text-decoration: underline; }
 @keyframes entrada-foto { from { transform: scale(1.08); filter: brightness(.5) blur(2px); } to { transform: none; filter: none; } }
 

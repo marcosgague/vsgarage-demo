@@ -46,10 +46,8 @@
           <h1 id="hero-titulo">Coches de ocasión en Almendralejo</h1>
           <p class="hero__entrada">Concesionario multimarca. Elige el coche, pregunta por WhatsApp y ven a verlo al número 7 de la avenida de a Rúa.</p>
           <div class="botones">
-            <a class="boton boton--primario" href="#stock">Ver vehículos</a>
-            <a class="boton boton--contorno" data-wa="general" href="#" target="_blank" rel="noopener">
-              <svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Hablar por WhatsApp
-            </a>
+            <a class="boton boton--primario hero__busco" href="#busco">¿Buscas un coche concreto?</a>
+            <a class="boton boton--contorno" href="#stock">Ver vehículos</a>
           </div>
         </div>
         <div class="hero__franja">
@@ -61,28 +59,7 @@
         </div>
       </section>
 
-      <section class="seccion" id="stock" aria-labelledby="stock-titulo">
-        <div class="contenedor">
-          <div class="seccion__cabeza">
-            <h2 id="stock-titulo">Vehículos destacados</h2>
-            <p class="seccion__nota">Precio al contado en cada coche. Pulsa uno para ver su ficha.</p>
-          </div>
-          <ul class="rejilla" id="rejilla-stock" role="list"></ul>
-        </div>
-      </section>
-
-      <section class="seccion opiniones" id="opiniones" aria-labelledby="opiniones-titulo">
-        <div class="contenedor opiniones__fila">
-          <div class="opiniones__nota">
-            <h2 id="opiniones-titulo">Lo que dicen los clientes</h2>
-            <p class="nota-google"><span class="nota-google__cifra" id="nota-cifra"></span><span class="estrellas" aria-hidden="true">★★★★★</span></p>
-            <p class="nota-google__pie" id="nota-pie"></p>
-          </div>
-          <ul class="opiniones__lista" id="lista-opiniones" role="list"></ul>
-        </div>
-      </section>
-
-      <section class="seccion seccion--busco" aria-labelledby="busco-titulo">
+      <section id="busco" class="seccion seccion--busco" aria-labelledby="busco-titulo">
         <div class="contenedor busco">
           <div class="busco__texto">
             <h2 id="busco-titulo">¿Buscas un coche concreto?</h2>
@@ -104,7 +81,28 @@
           </form>
         </div>
       </section>
-    </div>
+       <section class="seccion" id="stock" aria-labelledby="stock-titulo">
+        <div class="contenedor">
+          <div class="seccion__cabeza">
+            <h2 id="stock-titulo">Vehículos destacados</h2>
+            <p class="seccion__nota">Precio al contado en cada coche. Pulsa uno para ver su ficha.</p>
+          </div>
+          <ul class="rejilla" id="rejilla-stock" role="list"></ul>
+        </div>
+      </section>
+
+      <section class="seccion opiniones" id="opiniones" aria-labelledby="opiniones-titulo">
+        <div class="contenedor opiniones__fila">
+          <div class="opiniones__nota">
+            <h2 id="opiniones-titulo">Lo que dicen los clientes</h2>
+            <p class="nota-google"><span class="nota-google__cifra" id="nota-cifra"></span><span class="estrellas" aria-hidden="true">★★★★★</span></p>
+            <p class="nota-google__pie" id="nota-pie"></p>
+          </div>
+          <ul class="opiniones__lista" id="lista-opiniones" role="list"></ul>
+        </div>
+      </section>
+
+   </div>
 
     <!-- Ficha de vehículo (se rellena desde data/vehiculos.js) -->
     <article class="ficha" id="vista-ficha" hidden aria-live="polite"></article>
