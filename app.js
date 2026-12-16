@@ -89,6 +89,23 @@
     return "<div><dt>" + etq + "</dt><dd>" + valor + "</dd></div>";
   }
 
+  function detalles(c) {
+    var m = c.medidas;
+    var campos = [
+      ["Cambio", c.cambio], ["Cilindrada", c.cilindrada],
+      ["Distintivo DGT", c.etiqueta], ["Carrocería", c.carroceria],
+      ["Puertas", c.puertas], ["Plazas", c.plazas], ["Color", c.color],
+      ["Largo × ancho × alto", m && [m.largo, m.ancho, m.alto].join(" × ") + " mm"]
+    ].filter(function (par) { return par[1]; });
+    var html = campos.length ? '<section class="detalle"><h2>Ficha técnica</h2><dl class="datos">' +
+      campos.map(function (par) { return fila(par[0], esc(par[1])); }).join("") + "</dl></section>" : "";
+    if (c.equipamiento && c.equipamiento.length) {
+      html += '<section class="detalle"><h2>Equipamiento</h2><ul>' +
+        c.equipamiento.map(function (item) { return "<li>" + esc(item) + "</li>"; }).join("") + "</ul></section>";
+    }
+    return html;
+  }
+
   function pintarFicha(c) {
     var principal = c.imagenes[0];
     var wa = enlaceWa(mensajeCoche(c));
@@ -114,6 +131,9 @@
             '<p class="ficha__marca">' + esc(c.marca) + "</p>" +
             '<h1 class="ficha__modelo" tabindex="-1">' + esc(c.modelo) + "</h1>" +
             '<p class="ficha__precio"><span>' + precio(c.precio) + '</span><small>al contado</small></p>' +
+            (c.ivaIncluido || c.garantia ? '<p class="condiciones">' +
+              [c.ivaIncluido && "IVA incluido", c.garantia && "Garantía de " + esc(c.garantia)].filter(Boolean).join(" · ") + "</p>" : "") +
+            (c.precioFinanciado ? '<p class="condiciones">Precio financiado ' + precio(c.precioFinanciado) + ". Consulta las condiciones con VS Garage.</p>" : "") +
             '<dl class="datos">' +
               fila("Año", c.anio) +
               fila("Kilómetros", km(c.km)) +
@@ -127,7 +147,7 @@
             '<p class="ficha__nota">Te responde una persona del concesionario. Puedes preguntar también por teléfono: <a href="tel:+34650964045">' + datos.telefono + "</a>.</p>" +
           "</div>" +
         "</div>" +
-      "</div>";
+      detalles(c) + "</div>";
 
     barraWa.querySelector("a").href = wa;
 

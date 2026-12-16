@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 80" role="img" aria-label="VS">
-  <g fill="#F2C41A" transform="skewX(-14) translate(14 0)">
-    <!-- V en forma de visto: brazo corto a la izquierda, trazo largo que sube -->
-    <path d="M4 28 H24 L38 50 L64 8 H86 L48 72 H30 Z"/>
-    <!-- S geométrica -->
-    <path d="M100 8 H146 V22 H104 V32 H134 Q146 32 146 44 V60 Q146 72 134 72 H84 V58 H128 V46 H98 Q88 46 88 34 V20 Q88 8 100 8 Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 40 1120 565" role="img" aria-label="VS">
+  <!-- V amarilla: brazo izquierdo grueso y brazo derecho que sube y se convierte en la barra superior de la S -->
+  <path fill="#EDB91E" d="M30 60 H210 L413 372 L579 140 Q590 125 606 125 H1100 L1014 245 H712 L496 545 Q478 578 440 578 H398 Q368 578 354 552 Z"/>
+  <!-- S blanca: la mitad inferior de la S, con el corte inclinado paralelo a la V -->
+  <path fill="#ECECF2" d="M728 285 H1025 A85 85 0 0 1 1110 370 V500 A85 85 0 0 1 1025 585 H512 L596 468 H985 A39 39 0 0 0 985 390 H653 Z"/>
 </svg>
