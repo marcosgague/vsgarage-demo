@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VS Garage Premium Cars · Coches de ocasión en Almendralejo</title>
+  <meta name="claude:search" content="Demo de web de concesionario de coches de ocasión con catálogo de ejemplo. Se ven tres coches destacados con foto, precio al contado, año y kilómetros, y cada uno abre su ficha con galería y un botón para preguntar por WhatsApp. Estilo negro y amarillo de la marca, con fotos del showroom, como la web de un concesionario premium.">
+  <meta name="description" content="Concesionario multimarca de coches de ocasión en Almendralejo, Badajoz. Demo con catálogo de ejemplo.">
+  <meta name="theme-color" content="#141518">
+  <link rel="icon" href="logo/emblema.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="marca" href="#inicio" aria-label="VS Garage Premium Cars, inicio">
+        <img class="marca__emblema" src="logo/emblema.svg" alt="" width="60" height="32">
+        <span class="marca__texto">
+          <span class="marca__nombre">VS Garage</span>
+          <span class="marca__lema">Premium Cars</span>
+        </span>
+      </a>
+      <span class="demo-chip" title="Esta web es una demostración. Los vehículos y las fotos son de ejemplo.">Demo · Catálogo de ejemplo</span>
+      <nav class="nav" aria-label="Principal">
+        <a href="#stock">Stock</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav__wa" data-wa="general" href="#" target="_blank" rel="noopener"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- Portada -->
+    <div id="vista-portada">
+      <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+        <div class="hero__foto">
+          <img src="img/mustang-1.jpg" alt="Ford Mustang Convertible negro en el showroom de VS Garage" fetchpriority="high">
+        </div>
+        <div class="contenedor hero__contenido">
+          <h1 id="hero-titulo">Coches de ocasión en Almendralejo</h1>
+          <p class="hero__entrada">Concesionario multimarca. Elige el coche, pregunta por WhatsApp y ven a verlo a la Avenida de A Rúa.</p>
+          <div class="botones">
+            <a class="boton boton--primario" href="#stock">Ver vehículos</a>
+            <a class="boton boton--contorno" data-wa="general" href="#" target="_blank" rel="noopener">
+              <svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Hablar por WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="hero__franja">
+          <div class="contenedor hero__franja-fila">
+            <a href="tel:+34650964045"><svg class="icono" aria-hidden="true"><use href="#i-telefono"/></svg>650 96 40 45</a>
+            <span><svg class="icono" aria-hidden="true"><use href="#i-mapa"/></svg>Avenida de A Rúa, Almendralejo</span>
+            <span>Multimarca · Coches de ocasión</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion" id="stock" aria-labelledby="stock-titulo">
+        <div class="contenedor">
+          <div class="seccion__cabeza">
+            <h2 id="stock-titulo">Vehículos destacados</h2>
+            <p class="seccion__nota">Precio al contado en cada coche. Pulsa uno para ver su ficha.</p>
+          </div>
+          <ul class="rejilla" id="rejilla-stock" role="list"></ul>
+        </div>
+      </section>
+
+      <section class="seccion opiniones" id="opiniones" aria-labelledby="opiniones-titulo">
+        <div class="contenedor opiniones__fila">
+          <div class="opiniones__nota">
+            <h2 id="opiniones-titulo">Lo que dicen los clientes</h2>
+            <p class="nota-google"><span class="nota-google__cifra" id="nota-cifra"></span><span class="estrellas" aria-hidden="true">★★★★★</span></p>
+            <p class="nota-google__pie" id="nota-pie"></p>
+          </div>
+          <ul class="opiniones__lista" id="lista-opiniones" role="list"></ul>
+        </div>
+      </section>
+
+      <section class="seccion seccion--busco" aria-labelledby="busco-titulo">
+        <div class="contenedor busco">
+          <div class="busco__texto">
+            <h2 id="busco-titulo">¿Buscas un coche concreto?</h2>
+            <p>Dinos qué modelo quieres y cuánto quieres gastar. Te contestamos por WhatsApp.</p>
+          </div>
+          <form class="busco__form" id="form-busco" novalidate>
+            <label class="campo">
+              <span>Marca y modelo</span>
+              <input name="modelo" type="text" autocomplete="off" placeholder="Ej.: BMW Serie 3 Touring">
+            </label>
+            <label class="campo">
+              <span>Presupuesto (€)</span>
+              <input name="presupuesto" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej.: 18.000">
+            </label>
+            <a class="boton boton--oscuro" id="enlace-busco" href="#" target="_blank" rel="noopener">
+              <svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Escribir por WhatsApp
+            </a>
+            <p class="busco__ayuda">Puedes dejar los campos vacíos y completarlos en WhatsApp.</p>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- Ficha de vehículo (se rellena desde data/vehiculos.js) -->
+    <article class="ficha" id="vista-ficha" hidden aria-live="polite"></article>
+
+    <section class="seccion contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor contacto__fila">
+        <h2 id="contacto-titulo">Contacto</h2>
+        <div class="contacto__datos">
+          <a class="contacto__dato" href="tel:+34650964045">
+            <svg class="icono" aria-hidden="true"><use href="#i-telefono"/></svg>
+            <span><span class="contacto__etq">Teléfono y WhatsApp</span><span class="contacto__valor">650 96 40 45</span></span>
+          </a>
+          <a class="contacto__dato" href="https://www.google.com/maps/search/?api=1&query=Avenida%20de%20A%20R%C3%BAa%2C%20Almendralejo" target="_blank" rel="noopener">
+            <svg class="icono" aria-hidden="true"><use href="#i-mapa"/></svg>
+            <span><span class="contacto__etq">Dónde estamos</span><span class="contacto__valor">Avenida de A Rúa, Almendralejo</span></span>
+          </a>
+          <a class="contacto__dato" href="mailto:vscarsalmendralejo@gmail.com">
+            <svg class="icono" aria-hidden="true"><use href="#i-correo"/></svg>
+            <span><span class="contacto__etq">Correo</span><span class="contacto__valor contacto__valor--corto">vscarsalmendralejo@<wbr>gmail.com</span></span>
+          </a>
+          <div class="contacto__dato contacto__dato--redes">
+            <svg class="icono" aria-hidden="true"><use href="#i-redes"/></svg>
+            <span><span class="contacto__etq">Síguenos</span><span class="contacto__redes" id="lista-redes"></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <p>© VS Garage Premium Cars · Almendralejo (Badajoz)</p>
+      <p>Fotos de los anuncios de VS Garage. Precios y datos de ejemplo para esta demo.</p>
+    </div>
+  </footer>
+
+  <!-- Barra fija de WhatsApp en la ficha (móvil) -->
+  <div class="barra-wa" id="barra-wa" hidden>
+    <a class="boton boton--primario boton--ancho" data-wa="ficha" href="#" target="_blank" rel="noopener">
+      <svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Preguntar por este coche
+    </a>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.13-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+    <symbol id="i-telefono" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11 11 0 0 0 5.2 5.2l1.4-2.1 4.2 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5Z"/></symbol>
+    <symbol id="i-mapa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-correo" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 7 8.5 6.5L20.5 7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-redes" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.8" cy="7.2" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-6-6 6 6 6"/></symbol>
+  </svg>
+
+  <script src="data/vehiculos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
