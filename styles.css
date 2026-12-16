@@ -105,8 +105,8 @@ a { color: inherit; text-underline-offset: .2em; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; isolation: isolate; min-height: calc(100svh - 72px); max-height: 940px; display: grid; grid-template-rows: 1fr auto; overflow: hidden; background: var(--negro); }
-.hero__foto { position: absolute; inset: 0 0 0 34%; z-index: -2; }
-.hero__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; animation: entrada-foto 2s var(--ease) both; }
+.hero__foto { overflow: hidden; position: absolute; inset: 0 0 0 34%; z-index: -2; }
+.hero__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
 .hero__foto::after {
   content: ""; position: absolute; inset: 0;
   background:
@@ -131,7 +131,6 @@ a { color: inherit; text-underline-offset: .2em; }
 .hero__franja-fila > :last-child { margin-left: auto; font-weight: 600; }
 .hero__franja .icono { color: var(--amarillo); }
 .hero__franja a:hover { text-decoration: underline; }
-@keyframes entrada-foto { from { transform: scale(1.08); filter: brightness(.5) blur(2px); } to { transform: none; filter: none; } }
 
 /* ---------- Secciones ---------- */
 .seccion { padding-block: clamp(4rem, 9vw, 7rem); }
