@@ -8,7 +8,7 @@
 window.VS_GARAGE = {
   telefono: "650 96 40 45",
   whatsapp: "34650964045",
-  direccion: "Avenida de A Rúa, Almendralejo",
+  direccion: "Av. de a Rúa, 7, 06200 Almendralejo, Badajoz",
   correo: "vscarsalmendralejo@gmail.com",
   redes: [
     { nombre: "Instagram", usuario: "@vsgaragealmendralejo", url: "https://www.instagram.com/vsgaragealmendralejo/" },
